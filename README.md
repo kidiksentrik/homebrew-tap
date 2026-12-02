@@ -5,25 +5,27 @@ Official Homebrew Tap for [Calendar-On-Demand](https://cal-ondemand.com/) — an
 ## Install
 
 ```bash
-brew install --cask kidiksentrik/tap/calendar-on-demand
+brew tap kidiksentrik/tap
+brew install --cask kidiksentrik/tap/cal-ondemand
 ```
 
+> If Homebrew 7 prompts that the tap is untrusted, run `brew trust kidiksentrik/tap` once and retry.
 > Gatekeeper quarantine removal (`xattr -cr`) is handled automatically during installation and upgrades.
 
 ## Update
 
 ```bash
-brew upgrade --cask calendar-on-demand
+brew upgrade --cask cal-ondemand
 ```
 
 ## Uninstall
 
 ```bash
-brew uninstall --cask calendar-on-demand
+brew uninstall --cask cal-ondemand
 ```
 
 To also remove local settings and cached data:
 
 ```bash
-brew uninstall --cask --zap calendar-on-demand
+brew uninstall --cask --zap cal-ondemand
 ```

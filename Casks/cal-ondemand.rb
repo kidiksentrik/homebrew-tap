@@ -1,4 +1,4 @@
-cask "calendar-on-demand" do
+cask "cal-ondemand" do
   version "1.9.4"
   sha256 "eebf522ee488883f689eaa69cffcc523203082fbe0da553a5e141cc22d65324c"
 
