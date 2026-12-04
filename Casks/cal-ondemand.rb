@@ -1,6 +1,6 @@
 cask "cal-ondemand" do
-  version "1.9.5"
-  sha256 "97f497b9d852bcf85fd0c6268ea2ff798040b0280b91718e8eaea99ee7e578f7"
+  version "1.9.6"
+  sha256 "4b00b5ff52afc7c9e5c491f15b8ffb972384a7dae66b7e5f81acaedf7cb30908"
 
   url "https://github.com/kidiksentrik/Calendar-On-Demand/releases/download/v#{version}/Calendar-On-Demand-Mac-#{version}.dmg"
   name "Calendar-On-Demand"
