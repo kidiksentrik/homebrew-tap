@@ -15,7 +15,7 @@ brew install --cask kidiksentrik/tap/cal-ondemand
 ## Update
 
 ```bash
-brew upgrade --cask cal-ondemand
+brew update && brew upgrade --cask cal-ondemand
 ```
 
 ## Uninstall
